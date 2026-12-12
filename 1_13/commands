@@ -1,2 +1,2 @@
-cd C:\Docker\1_13
-notepad commands
+docker build -t hello-backend .
+docker run -p 8080:8080 hello-backend
